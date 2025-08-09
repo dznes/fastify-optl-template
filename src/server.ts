@@ -4,8 +4,7 @@ import { app } from './app'
 app
   .listen({ port: env.PORT })
   .then(() => {
-    app.log.info(`HTTP Server running in port ${env.PORT}`);
-    console.info('TESTE PRA VER SE CONTABILIZA')
+    console.log(`HTTP Server running in port ${env.PORT}`);
   })
   .catch(() => {
     app.log.error("Failed to start HTTP Server");

@@ -1,7 +1,7 @@
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 
 export function routes(app: FastifyInstance) {
-  app.get("/", async (request: FastifyRequest, reply: FastifyReply) => {
+  app.post("/", async (request: FastifyRequest, reply: FastifyReply) => {
     request.log.info("Home page logger");
     reply.log.info("ok");
     return reply.status(200).send("ok");
